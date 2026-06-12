@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+</PreferenceScreen>
+
+<!--
+이하는 삼성 디벨로퍼즈부터 따온 코드
+-->
+<remote-actions version="1.2"
+<!--
+enable_key="string">
+-->
+    <action
+        id="UP"
+        label="@airactiontest/Up"
+        <!--
+        1.2 버전부터는
+        The position of this action is determined in the App action list. The default gesture is determined by the preferece Tag.
+        -->
+        priority="1"
+        <!--
+        repeatable=["false"]
+        repeatable_interval=["short" | "medium" | "long" | "int"]
+
+        그리고 trigger_key는 공부해봐야 할듯
+        앱으로부터 받을 키이벤트라는데, trigger_key는 발동시킬 키를 말하는 건가?
+        -->
+        trigger_key="PAGE_UP">
+        <preference name="gesture"
+                    value="swipe_up"/>
+    </action>
+</remote-actions>
+
+<!--
+주석처리된 부분이 없어도 잘 돌아감을 확인하면, 주석처리된 부분은 나중에
+몽땅 지우리라 하고 생각함. 그 쪽의 코드가 보기 더 편하니까. (지운 부분은 블로그에 옮겨)
+-->
