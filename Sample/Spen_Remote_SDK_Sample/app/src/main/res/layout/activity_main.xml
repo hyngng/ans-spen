@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal|center_vertical"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/connect_button"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="Connect" />
+
+        <Button
+            android:id="@+id/motion_button"
+            android:layout_width="200dp"
+            android:layout_height="60dp"
+            android:text="Start - Motion" />
+
+        <TextView
+            android:id="@+id/button_state"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:gravity="center"
+            android:text="BUTTON"
+            android:textSize="20sp" />
+
+        <TextView
+            android:id="@+id/air_motion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:text="AIR MOTION"
+            android:textSize="20sp" />
+
+        <ImageView
+            android:id="@+id/pointer"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:src="@drawable/black" />
+
+    </LinearLayout>
+
+</FrameLayout>

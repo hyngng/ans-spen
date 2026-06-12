@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-9">
+
+
+<!--첫 번째-->
+<remote-actions version="1.2"
+enable_key="string">
+    <action
+        id="PlusCurntNum"
+        label="@string/resource_name"
+        priority="int"
+        trigger_key="string"
+        repeatable=["true"]
+        repeatable_interval=["medium"]>
+        <!--Short:300ms | Medium:500ms | Long:1000ms | int:50~3000ms-->
+        <preference name="gesture" value=["swipe_up"]/>
+        <!--"click", "double_click", "swipe_left", "swipe_right",
+        "swipe_up", "swipe_down", "circle_ccw", "circle_cw"-->
+    </action>
+</remote-actions>
+
+
+<!--두 번째-->
+<remote-actions version="1.2"
+enable_key="string">
+    <action
+        id="MinusCurntNum"
+        label="@string/resource_name"
+        priority="int"
+        trigger_key="string"
+        repeatable=["true"]
+        repeatable_interval=["medium"]>
+        <!--Short:300ms | Medium:500ms | Long:1000ms | int:50~3000ms-->
+        <preference name="gesture" value=["swipe_down"]/>
+        <!--"click", "double_click", "swipe_left", "swipe_right",
+        "swipe_up", "swipe_down", "circle_ccw", "circle_cw"-->
+    </action>
+</remote-actions>
+
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+</PreferenceScreen>
